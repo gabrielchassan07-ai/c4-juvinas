@@ -1,0 +1,450 @@
+[
+ {
+  "name": "chestnut_a",
+  "kind": "tree",
+  "species": "Castanea sativa",
+  "height": 14.0,
+  "crownRadius": 6.41,
+  "trunkRadius": 0.52,
+  "lods": [
+   6990,
+   2192,
+   445
+  ],
+  "bark": "chestnut",
+  "bytes": 523280
+ },
+ {
+  "name": "chestnut_b",
+  "kind": "tree",
+  "species": "Castanea sativa",
+  "height": 17.01,
+  "crownRadius": 4.9,
+  "trunkRadius": 0.23,
+  "lods": [
+   6987,
+   2192,
+   446
+  ],
+  "bark": "chestnut",
+  "bytes": 513964
+ },
+ {
+  "name": "chestnut_c",
+  "kind": "tree",
+  "species": "Castanea sativa",
+  "height": 8.91,
+  "crownRadius": 3.58,
+  "trunkRadius": 0.105,
+  "lods": [
+   6989,
+   2189,
+   445
+  ],
+  "bark": "chestnut",
+  "bytes": 516520
+ },
+ {
+  "name": "oak_a",
+  "kind": "tree",
+  "species": "Quercus pubescens",
+  "height": 11.9,
+  "crownRadius": 5.48,
+  "trunkRadius": 0.3,
+  "lods": [
+   6987,
+   2191,
+   445
+  ],
+  "bark": "oak",
+  "bytes": 516336
+ },
+ {
+  "name": "oak_b",
+  "kind": "tree",
+  "species": "Quercus ilex",
+  "height": 8.01,
+  "crownRadius": 3.95,
+  "trunkRadius": 0.17,
+  "lods": [
+   6990,
+   2192,
+   445
+  ],
+  "bark": "oak",
+  "bytes": 530804
+ },
+ {
+  "name": "ash_a",
+  "kind": "tree",
+  "species": "Fraxinus excelsior",
+  "height": 15.03,
+  "crownRadius": 4.87,
+  "trunkRadius": 0.21,
+  "lods": [
+   6989,
+   2191,
+   445
+  ],
+  "bark": "smooth",
+  "bytes": 528444
+ },
+ {
+  "name": "ash_b",
+  "kind": "tree",
+  "species": "Robinia pseudoacacia",
+  "height": 9.95,
+  "crownRadius": 3.76,
+  "trunkRadius": 0.15,
+  "lods": [
+   6989,
+   2191,
+   446
+  ],
+  "bark": "oak",
+  "bytes": 500584
+ },
+ {
+  "name": "pine_a",
+  "kind": "tree",
+  "species": "Pinus sylvestris",
+  "height": 15.97,
+  "crownRadius": 4.52,
+  "trunkRadius": 0.24,
+  "lods": [
+   6853,
+   2189,
+   445
+  ],
+  "bark": "pine",
+  "bytes": 455000
+ },
+ {
+  "name": "pine_b",
+  "kind": "tree",
+  "species": "Pinus sylvestris",
+  "height": 12.02,
+  "crownRadius": 3.86,
+  "trunkRadius": 0.17,
+  "lods": [
+   6989,
+   2189,
+   446
+  ],
+  "bark": "pine",
+  "bytes": 493452
+ },
+ {
+  "name": "alder_a",
+  "kind": "tree",
+  "species": "Alnus glutinosa",
+  "height": 12.91,
+  "crownRadius": 3.94,
+  "trunkRadius": 0.145,
+  "lods": [
+   6990,
+   2189,
+   446
+  ],
+  "bark": "smooth",
+  "bytes": 537612
+ },
+ {
+  "name": "douglas_a",
+  "kind": "tree",
+  "species": "Pseudotsuga menziesii",
+  "height": 24.13,
+  "crownRadius": 3.24,
+  "trunkRadius": 0.31,
+  "lods": [
+   6990,
+   2190,
+   445
+  ],
+  "bark": "oak",
+  "bytes": 551976
+ },
+ {
+  "name": "douglas_b",
+  "kind": "tree",
+  "species": "Pseudotsuga menziesii",
+  "height": 15.32,
+  "crownRadius": 2.52,
+  "trunkRadius": 0.19,
+  "lods": [
+   6990,
+   2191,
+   446
+  ],
+  "bark": "oak",
+  "bytes": 555376
+ },
+ {
+  "name": "snag_a",
+  "kind": "tree",
+  "species": "bois mort",
+  "height": 9.4,
+  "crownRadius": 1.92,
+  "trunkRadius": 0.225,
+  "lods": [
+   801,
+   281,
+   106
+  ],
+  "bark": "chestnut",
+  "bytes": 51200
+ },
+ {
+  "name": "rock_a",
+  "kind": "rock",
+  "species": "granite moussu",
+  "height": 0.84,
+  "crownRadius": 1.15,
+  "trunkRadius": 0.9,
+  "lods": [
+   2400,
+   390
+  ],
+  "bark": null,
+  "bytes": 90892
+ },
+ {
+  "name": "rock_b",
+  "kind": "rock",
+  "species": "granite moussu",
+  "height": 0.82,
+  "crownRadius": 0.79,
+  "trunkRadius": 0.7,
+  "lods": [
+   2300,
+   380
+  ],
+  "bark": null,
+  "bytes": 108848
+ },
+ {
+  "name": "rock_c",
+  "kind": "rock",
+  "species": "granite moussu",
+  "height": 0.59,
+  "crownRadius": 0.51,
+  "trunkRadius": 0.5,
+  "lods": [
+   1900,
+   340
+  ],
+  "bark": null,
+  "bytes": 99292
+ },
+ {
+  "name": "stone_a",
+  "kind": "rock",
+  "species": "granite moussu",
+  "height": 0.11,
+  "crownRadius": 0.17,
+  "trunkRadius": 0.16,
+  "lods": [
+   620,
+   120
+  ],
+  "bark": null,
+  "bytes": 32480
+ },
+ {
+  "name": "stone_b",
+  "kind": "rock",
+  "species": "granite moussu",
+  "height": 0.07,
+  "crownRadius": 0.11,
+  "trunkRadius": 0.1,
+  "lods": [
+   420,
+   90
+  ],
+  "bark": null,
+  "bytes": 28652
+ },
+ {
+  "name": "bush_a",
+  "kind": "shrub",
+  "species": "Corylus avellana",
+  "height": 2.39,
+  "crownRadius": 1.48,
+  "trunkRadius": 0.032,
+  "lods": [
+   894,
+   225
+  ],
+  "bark": "smooth",
+  "bytes": 66120
+ },
+ {
+  "name": "bush_b",
+  "kind": "shrub",
+  "species": "Cornus sanguinea",
+  "height": 1.78,
+  "crownRadius": 1.14,
+  "trunkRadius": 0.022,
+  "lods": [
+   894,
+   224
+  ],
+  "bark": "smooth",
+  "bytes": 66540
+ },
+ {
+  "name": "broom_a",
+  "kind": "shrub",
+  "species": "Cytisus scoparius",
+  "height": 2.11,
+  "crownRadius": 0.93,
+  "trunkRadius": 0.03,
+  "lods": [
+   732,
+   214
+  ],
+  "bark": "smooth",
+  "bytes": 50536
+ },
+ {
+  "name": "broom_b",
+  "kind": "shrub",
+  "species": "Cytisus scoparius",
+  "height": 1.54,
+  "crownRadius": 0.76,
+  "trunkRadius": 0.03,
+  "lods": [
+   692,
+   214
+  ],
+  "bark": "smooth",
+  "bytes": 48688
+ },
+ {
+  "name": "bramble_a",
+  "kind": "shrub",
+  "species": "Rubus fruticosus",
+  "height": 0.91,
+  "crownRadius": 1.72,
+  "trunkRadius": 0.01,
+  "lods": [
+   617,
+   216
+  ],
+  "bark": "smooth",
+  "bytes": 44764
+ },
+ {
+  "name": "fern_a",
+  "kind": "ground",
+  "species": "Dryopteris filix-mas",
+  "height": 0.63,
+  "crownRadius": 0.78,
+  "trunkRadius": 0.02,
+  "lods": [
+   240,
+   48
+  ],
+  "bark": null,
+  "bytes": 14392
+ },
+ {
+  "name": "fern_b",
+  "kind": "ground",
+  "species": "Blechnum spicant",
+  "height": 0.48,
+  "crownRadius": 0.61,
+  "trunkRadius": 0.02,
+  "lods": [
+   204,
+   34
+  ],
+  "bark": null,
+  "bytes": 14740
+ },
+ {
+  "name": "grass_tall_a",
+  "kind": "ground",
+  "species": "Dactylis glomerata, Arrhenatherum",
+  "height": 0.9,
+  "crownRadius": 0.8,
+  "trunkRadius": 0.02,
+  "lods": [
+   56,
+   14
+  ],
+  "bark": null,
+  "bytes": 5996
+ },
+ {
+  "name": "grass_tall_b",
+  "kind": "ground",
+  "species": "Bromus, Poa",
+  "height": 0.88,
+  "crownRadius": 0.76,
+  "trunkRadius": 0.02,
+  "lods": [
+   56,
+   14
+  ],
+  "bark": null,
+  "bytes": 6000
+ },
+ {
+  "name": "grass_tall_c",
+  "kind": "ground",
+  "species": "Poa, Festuca",
+  "height": 0.72,
+  "crownRadius": 0.7,
+  "trunkRadius": 0.02,
+  "lods": [
+   56,
+   14
+  ],
+  "bark": null,
+  "bytes": 5996
+ },
+ {
+  "name": "umbel_a",
+  "kind": "ground",
+  "species": "Anthriscus sylvestris",
+  "height": 0.94,
+  "crownRadius": 0.49,
+  "trunkRadius": 0.02,
+  "lods": [
+   152,
+   38
+  ],
+  "bark": null,
+  "bytes": 12328
+ },
+ {
+  "name": "flowers_a",
+  "kind": "ground",
+  "species": "fleurs des talus",
+  "height": 0.53,
+  "crownRadius": 0.65,
+  "trunkRadius": 0.02,
+  "lods": [
+   120,
+   30
+  ],
+  "bark": null,
+  "bytes": 10220
+ },
+ {
+  "name": "ivy_a",
+  "kind": "ground",
+  "species": "Hedera helix",
+  "height": 2.16,
+  "crownRadius": 1.03,
+  "trunkRadius": 0.02,
+  "lods": [
+   168,
+   48
+  ],
+  "bark": null,
+  "bytes": 12764,
+  "note": "plaque murale : x -1..1, y 0..2, +z vers l exterieur"
+ }
+]
